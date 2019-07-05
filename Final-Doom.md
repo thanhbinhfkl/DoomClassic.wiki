@@ -1,0 +1,7 @@
+Final Doom is a compilation of two standalone Doom II modifications, TNT: Evilution and The Plutonia Experiment, which include full sets of new levels (both of them use the same level structure as Doom II with 30 regular levels and 2 secret levels), new graphics and textures, and new text interlude screens in addition to most of the resources from Doom II and some from Doom. TNT: Evilution contains a mostly new soundtrack, while The Plutonia Experiment uses music from Doom and Doom II: Hell on Earth. It was released on June 17, 1996 by id Software under the initiative of John Romero and developed by members of the fan community belonging to TeamTNT.
+
+TNT: Evilution was developed independently by TeamTNT, and was purchased by id Software when it was practically complete. The Plutonia Experiment, on the other hand, was created specifically for Final Doom after its authors showed some of the id Software developers an incomplete set of levels. Its two authors, while part of TeamTNT and also contributors to TNT: Evilution, produced The Plutonia Experiment independently.
+
+Each of the two standalone IWADs is presented as a sequel to Doom II, referencing events from the original game in their background stories, particularly the invasion of Earth, but without referencing each other in any way.
+
+Since the Final Doom IWADs each contain most of the resources from Doom II, and replace the rest, they can be used along with add-ons made for Doom II, notwithstanding some possible visual inconsistencies of minor importance.
